@@ -6,7 +6,11 @@ ok so basicly this mod gives you a PHONE in minecraft. like an actual phone you 
 
 press P and your guy pulls it out his pocket
 
-## [DOWNLOAD IT HERE](../../releases/latest)
+## DOWNLOAD
+- **[for minecraft 26.3](https://github.com/pandaxcrew0-arch/PandaYXZ/raw/main/downloads/phone-appliance-7.5.0-mc26.3.jar)**
+- **[for minecraft 26.2](https://github.com/pandaxcrew0-arch/PandaYXZ/raw/main/downloads/phone-appliance-7.5.0-mc26.2.jar)**
+
+if you had the old one (streamer-necessities) DELETE IT FIRST or the game wont start. ur friends and settings stay
 
 ## stuff it has
 - facetime but its called PixelTime. you can call ur friends and they see your guy AND the world behind you
