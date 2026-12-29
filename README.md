@@ -44,6 +44,6 @@ MAKE SURE you download the one for ur version or it wont work
 
 **i found a bug** post it in the Idea Box app on the phone and ill look at it
 
-made by PandaYXZ (i used AI to help make it)
+made by PandaYXZ
 
 if you like it tell ur friends pls 🙏
